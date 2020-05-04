@@ -16,7 +16,7 @@
 1. mailServerSendGrid.yml
 1. goPhish.yml
 1. ghostPhish.yml
-# Building things
+# Building Things
 ## Phishing
 1. [Compartmentalized GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
 1. [Tips and Tricks](https://github.com/scottgoetz/ansible/wiki/Phishing-Tips-and-Tricks)
