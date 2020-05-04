@@ -1,0 +1,8 @@
+**Note:** This assumes you client/target is not configured with an unprivileged user and does not use SSH keys. If this does not apply to you, modify secureSetup.yml appropriately.
+1. Generate and record password hash for the new unprivilged user use in .yml files:
+   * mkpasswd -m sha-512
+2. Disable host key checking:
+   * sudo vi /etc/ansible/ansible.cfg
+3. sudo apt-get install sshpass
+4. Generate ssh keypairs for Clients, annotate paths for .yml files:
+   * ssh-keygen
