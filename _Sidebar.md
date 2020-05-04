@@ -25,7 +25,7 @@
     1. Check MX records
     1. [Check DMARC record](https://github.com/scottgoetz/ansible/wiki/Check-DMARC-record)
     1. [Check DKIM record](https://github.com/scottgoetz/ansible/wiki/Check-DKIM-record)
-    1. Check blacklists
+    1. [Check blacklists](https://github.com/scottgoetz/ansible/wiki/Check-Blacklists)
     1. Mail-tester
 1. Creating Emails
     1. [Editing email HTML](https://github.com/scottgoetz/ansible/wiki/Editing-email-HTML/)
