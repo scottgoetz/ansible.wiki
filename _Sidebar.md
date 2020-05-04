@@ -20,7 +20,7 @@
 ## Phishing
 1. [Compartmentalized GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
 1. [Tips and Tricks](https://github.com/scottgoetz/ansible/wiki/Phishing-Tips-and-Tricks)
-    1. Editing email HTML
+    1. [Editing email HTML](https://github.com/scottgoetz/ansible/wiki/)
     1. Generating and editing email from generic templates
     1. Connect mail client to mail server
     1. Check you can receive email
