@@ -19,4 +19,4 @@
 # Building things
 ## Phishing
 1. [Compartmentalized GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
-2. Tips and Tricks
+2. [Tips and Tricks](https://github.com/scottgoetz/ansible/wiki/Phishing-Tips-and-Tricks)
