@@ -17,3 +17,4 @@
 1. goPhish.yml
 1. ghostPhish.yml
 # Building things
+1. GoPhish
