@@ -22,7 +22,7 @@
 1. Tips and Tricks
     1. [Editing email HTML](https://github.com/scottgoetz/ansible/wiki/)
     1. [Generic Email Templates](https://github.com/scottgoetz/ansible/wiki/)
-    1. Connect mail client to mail server
+    1. [Connect mail client to mail server](https://github.com/scottgoetz/ansible/wiki/Connect-mail-client-to-mail-server)
     1. Check you can receive email
     1. Check blacklists
     1. check mail records are setup properly
