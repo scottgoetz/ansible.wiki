@@ -5,7 +5,7 @@ Overview
 1. [Pre-setup](https://github.com/scottgoetz/ansible/wiki/Pre-Setup)
 1. [Initialize playbook variables](https://github.com/scottgoetz/ansible/wiki/Initialize-playbook-variables)
 1. [Review playbooks](https://github.com/scottgoetz/ansible/wiki/Review-playbooks)
-1. Executing playbooks
+1. [Executing playbooks](https://github.com/scottgoetz/ansible/wiki/Executing-playbooks)
 1. Rebuilding a Client
 # Playbooks
 1. offensiveTools.yml
