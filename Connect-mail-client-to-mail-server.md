@@ -1,0 +1,1 @@
+![mailClientConfig](https://github.com/scottgoetz/ansible/blob/master/images/mailClientConfig.png)
