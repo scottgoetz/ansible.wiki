@@ -2,7 +2,7 @@
 Overview
 # How to get started
 1. [Installing Ansible](https://github.com/scottgoetz/ansible/wiki/Installing-Ansible)
-1. Pre-setup
+1. [Pre-setup](https://github.com/scottgoetz/ansible/wiki/Pre-Setup)
 1. Initialize playbook variables
 1. Review playbooks before execution
 1. How to execute playbooks
