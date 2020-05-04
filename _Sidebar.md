@@ -1,4 +1,5 @@
-# Overview
+# Home
+Overview
 # How to get started
 1. Install Ansible and dependencies
 1. Pre-setup
