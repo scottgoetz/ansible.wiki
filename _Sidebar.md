@@ -17,4 +17,4 @@
 1. goPhish.yml
 1. ghostPhish.yml
 # Building things
-1. GoPhish
+1. [Compartmentalized GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
