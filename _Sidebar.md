@@ -8,4 +8,10 @@ Overview
 1. How to execute playbooks
 1. Rebuild a Client
 # Playbooks
+1. offensiveTools.yml
+1. secureSetup.yml
+1. webRedirector.yml
+1. mailServer.yml
+  1. mailServerMailgun.yml
+1. goPhish.yml
 # Building things
