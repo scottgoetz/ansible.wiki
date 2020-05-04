@@ -4,7 +4,7 @@ Overview
 1. [Installing Ansible](https://github.com/scottgoetz/ansible/wiki/Installing-Ansible)
 1. [Pre-setup](https://github.com/scottgoetz/ansible/wiki/Pre-Setup)
 1. [Initialize playbook variables](https://github.com/scottgoetz/ansible/wiki/Initialize-playbook-variables)
-1. Review playbooks
+1. [Review playbooks](https://github.com/scottgoetz/ansible/wiki/Review-playbooks)
 1. How to execute playbooks
 1. Rebuild a Client
 # Playbooks
