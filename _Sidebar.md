@@ -27,3 +27,4 @@
     1. Check blacklists
     1. check mail records are setup properly
     1. Mail-tester
+## Cobalt Strike C2 Infrastrucutre
