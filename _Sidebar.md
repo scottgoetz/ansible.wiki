@@ -12,6 +12,6 @@ Overview
 1. secureSetup.yml
 1. webRedirector.yml
 1. mailServer.yml
-  1. mailServerMailgun.yml
+4a. mailServerMailgun.yml
 1. goPhish.yml
 # Building things
