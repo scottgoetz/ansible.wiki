@@ -6,3 +6,5 @@
 1. Review playbooks before execution
 1. How to execute playbooks
 1. For when you rebuild a Client and need to delete old keys
+# Playbook descriptions
+# Building things
