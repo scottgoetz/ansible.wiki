@@ -6,7 +6,7 @@ Overview
 1. [Initialize playbook variables](https://github.com/scottgoetz/ansible/wiki/Initialize-playbook-variables)
 1. [Review playbooks](https://github.com/scottgoetz/ansible/wiki/Review-playbooks)
 1. Executing playbooks
-1. Rebuild a Client
+1. Rebuilding a Client
 # Playbooks
 1. offensiveTools.yml
 1. secureSetup.yml
