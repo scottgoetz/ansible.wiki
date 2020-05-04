@@ -1,0 +1,9 @@
+Stripo.email is a decent website for editing email HTML. It's nice to use something like this because it seems like email HTML gets displayed a bit differently.
+
+https://stripo.email/en/demo/
+
+***
+![craftEmail](https://github.com/scottgoetz/ansible/blob/master/images/craftEmail.png)
+***
+
+
