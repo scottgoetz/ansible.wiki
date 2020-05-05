@@ -10,5 +10,6 @@
 1. Configure GoPhish before building
 1. Update and verify GoPhish.yml/GhostPhish.yml variables
 1. Run GoPhish.yml/GhostPhish.yml on Core
+1. Update .htaccess on Web Redirector
 
 ![compartmentalized gophish](https://github.com/scottgoetz/ansible/blob/master/images/phishing.PNG)
