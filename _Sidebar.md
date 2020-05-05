@@ -10,8 +10,8 @@
 # Building Things
 ## SSL Certs
 ## Phishing
-1. [Compartmentalized GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
-1. Check Infrastructure Setup Properly
+1. [Compartmentalized GoPhish infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
+1. Check infrastructure setup properly
     1. Check you can receive and view email    
         1. [Connect mail client to mail server](https://github.com/scottgoetz/ansible/wiki/Connect-mail-client-to-mail-server)
         1. [Check you can receive email](https://github.com/scottgoetz/ansible/wiki/Check-you-can-receive-email)
@@ -22,8 +22,8 @@
         1. [Check DKIM record](https://github.com/scottgoetz/ansible/wiki/Check-DKIM-record)
         1. [Check blacklists](https://github.com/scottgoetz/ansible/wiki/Check-Blacklists)
     1. Mail-tester
-1. Creating Emails
+1. Creating emails
     1. [Editing email HTML](https://github.com/scottgoetz/ansible/wiki/Editing-email-HTML/)
     1. [Generic Email Templates](https://github.com/scottgoetz/ansible/wiki/Generic-Email-Templates)
-1. .htaccess
+1. .htaccess example
 ## Cobalt Strike
