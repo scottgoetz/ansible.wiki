@@ -10,7 +10,7 @@
 # Building Things
 ## SSL Certs
 ## Phishing
-1. [3 Server GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
+1. [Compartmentalized GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
 1. Check Infrastructure Setup Properly
     1. [Connect mail client to mail server](https://github.com/scottgoetz/ansible/wiki/Connect-mail-client-to-mail-server)
     1. [Check you can receive email](https://github.com/scottgoetz/ansible/wiki/Check-you-can-receive-email)
