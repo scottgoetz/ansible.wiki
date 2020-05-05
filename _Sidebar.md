@@ -8,7 +8,6 @@
 1. [Executing playbooks](https://github.com/scottgoetz/ansible/wiki/Executing-playbooks)
 1. [Rebulding a Client](https://github.com/scottgoetz/ansible/wiki/Rebulding-a-Client)
 # Playbooks
-1. offensiveTools.yml
 1. secureSetup.yml
 1. webRedirector.yml
 1. mailServer.yml
@@ -16,6 +15,7 @@
 1. mailServerSendGrid.yml
 1. goPhish.yml
 1. ghostPhish.yml
+1. offensiveTools.yml
 # Building Things
 ## Phishing
 1. [3 Server GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
