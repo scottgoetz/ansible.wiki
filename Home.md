@@ -12,6 +12,7 @@ Ansible tasks use "modules" that are kind of like wrappers for OS commands, so t
   * Locks down SSH
   * Implements SSH Keys
   * Create unprivileged users
+  * Updates OS and packages
 #### offensiveTools.yml
   * Installs various tools, most from source
   * Nessus, Metasploit, GoPhish, CobaltStrike, Impacket, CrackMapExec, Responder, EyeWitness
