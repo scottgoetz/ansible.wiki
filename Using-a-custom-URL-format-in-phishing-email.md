@@ -6,7 +6,7 @@ An Apache server (Web Redirector) utilizing mod_rewrite and a .htaccess file can
 
 The .htaccess file on the Web Redirector contains a list of regex rules that can be utilized to manipulate the web traffic hitting the Web Redirector in a lot interesting ways. Specifically in this case, we can utilize the .htaccess functionality to remap Victims hitting the custom URL format to the URL format expected by the goPhish server.
 
-Additionally, the Web Redirector can "invisibly" proxy the Victim traffic to the goPhish web server, which is on a different computer altogether. This allows you to run multiple campaigns from 1 goPhish server. Each campaign could have its own Web Redirector (preventing other campaigns from getting burned) and can have its own custom URL format.
+Additionally, the Web Redirector can "invisibly" proxy the Victim traffic to the goPhish web server (which is on a different computer altogether), making it so the Victim is not aware that they are "redirected" or visiting a different web server. This allows you to run multiple campaigns from 1 goPhish server. Each campaign could have its own Web Redirector (preventing other campaigns from getting burned) and can have its own custom URL format.
 
 To create a custom URL, manually enter URL into your goPhish email template using the goPhish variable `{{.RID}}` into a link such as this: `https://phishingDomain.com/clientName/{{.RID}}/storedata`
 
