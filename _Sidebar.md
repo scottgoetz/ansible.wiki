@@ -8,7 +8,7 @@
 1. [Executing playbooks](https://github.com/scottgoetz/ansible/wiki/Executing-playbooks)
 1. [Rebulding a Client](https://github.com/scottgoetz/ansible/wiki/Rebulding-a-Client)
 # Playbooks
-1. secureSetup.yml
+1. [secureSetup.yml](https://github.com/scottgoetz/ansible/wiki/secureSetup.yml)
 1. webRedirector.yml
 1. mailServer.yml
 1. mailServerMailgun.yml
