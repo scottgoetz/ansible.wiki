@@ -5,3 +5,31 @@ Ansible is a "software provisioning, configuration management, and application-d
 These playbooks are meant to be modular, they can be used independently or in combination with each other. The playbooks might not be one size fits all, but thankfully Ansible is pretty easy to understand and you can easily swap, add, or remove tasks to fit your needs.
 
 Ansible tasks use "modules" that are kind of like wrappers for OS commands, so the playbooks feel very much like writing a bash or batch script executing serial OS commands. If there isn't a module to do what you want you can just perform actions using the "command line."
+
+# Current Playbooks
+#### secureSetup.yml
+  * Initial firewall rules
+  * Locks down SSH
+  * Implements SSH Keys
+  * Create unprivileged users
+#### offensiveTools.yml
+  * Installs various tools, most from source
+  * Nessus, Metasploit, GoPhish, CobaltStrike, Impacket, CrackMapExec, Responder, EyeWitness
+  * Additional firewall rules
+#### webRedirector.yml 
+  * Installs Apache
+  * Generates LetsEncrypt SSL certs
+  * Configures Apache mod_rewrite
+  * Additional firewall rules
+#### mailServer.yml
+  * Installs and configures Postfix
+  * Removes mail client IOCs from mail Headers
+  * SendGrid/Mailgun variants
+  * Additional firewall rules
+#### goPhish.yml
+  * Builds from source
+  * Changes default ports
+  * Additional firewall rules
+#### ghostPhish.yml
+  * IOCs removed from source code (ghostPhish.yml)
+  * Same as goPhish.yml
