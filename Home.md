@@ -16,6 +16,7 @@ Ansible tasks use "modules" that are kind of like wrappers for OS commands, so t
 #### offensiveTools.yml
   * Installs various tools, most from source
   * Nessus, Metasploit, GoPhish, CobaltStrike, Impacket, CrackMapExec, Responder, EyeWitness, and more!
+  * Changes some default settings, like Cobalt Strike port
   * Additional firewall rules
 #### webRedirector.yml 
   * Installs Apache
