@@ -8,7 +8,7 @@
 1. [Executing playbooks](https://github.com/scottgoetz/ansible/wiki/Executing-playbooks)
 1. [Rebulding a Client](https://github.com/scottgoetz/ansible/wiki/Rebulding-a-Client)
 # Building Things
-## Generating SSL Certs
+## SSL Certs
 ## Phishing
 1. [3 Server GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
 1. Check Infrastructure Setup Properly
