@@ -7,16 +7,8 @@
 1. [Review playbooks](https://github.com/scottgoetz/ansible/wiki/Review-playbooks)
 1. [Executing playbooks](https://github.com/scottgoetz/ansible/wiki/Executing-playbooks)
 1. [Rebulding a Client](https://github.com/scottgoetz/ansible/wiki/Rebulding-a-Client)
-# Playbooks
-1. [secureSetup.yml](https://github.com/scottgoetz/ansible/wiki/secureSetup.yml)
-1. webRedirector.yml
-1. mailServer.yml
-1. mailServerMailgun.yml
-1. mailServerSendGrid.yml
-1. goPhish.yml
-1. ghostPhish.yml
-1. offensiveTools.yml
 # Building Things
+## Generating SSL Certs
 ## Phishing
 1. [3 Server GoPhish Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
 1. Check Infrastructure Setup Properly
