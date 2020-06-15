@@ -26,5 +26,5 @@
     1. [Editing email HTML](https://github.com/scottgoetz/ansible/wiki/Editing-email-HTML/)
     1. [Generic Email Templates](https://github.com/scottgoetz/ansible/wiki/Generic-Email-Templates)
 1. [Custom phishing URL format](https://github.com/scottgoetz/ansible/wiki/Using-a-custom-URL-format-in-phishing-email)
-1. Sendgrid Integration
+1. SendGrid Integration
 ## Cobalt Strike
