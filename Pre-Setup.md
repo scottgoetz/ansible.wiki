@@ -2,7 +2,8 @@
 1. Generate and record password hash for the new unprivilged user use in .yml files:
    
     a. `mkpasswd -m sha-512`
-    b. save this password, it will be used in `secureSetup.yml`
+    
+    b. save this hash, it will be used in `secureSetup.yml`
 
 2. Disable host key checking:
    
