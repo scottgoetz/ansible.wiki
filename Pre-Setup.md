@@ -5,7 +5,9 @@
 
 2. Disable host key checking:
    
-    `sudo vi /etc/ansible/ansible.cfg`
+    a. `sudo vi /etc/ansible/ansible.cfg`
+    
+    b. uncomment `host_key_checking = False`
 
 3. Generate ssh keypairs for Clients, annotate paths for .yml files:
     
