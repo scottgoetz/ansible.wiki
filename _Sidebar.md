@@ -10,8 +10,8 @@
 # Building Things
 ## SSL Certs
 ## Phishing
-1. [Compartmentalized GoPhish infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
-1. Importance of Separate Mail and Web Infrastructure for Different Campaigns
+1. [Importance of Compartmentalized Infrastructure](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-GoPhish-Infrastructure)
+1. [Compartmentalized GoPhish Infrastructure Install](https://github.com/scottgoetz/ansible/wiki/Compartmentalized-Install)
 1. Mail Infrastructure Verification
     1. Check you can receive and view email    
         1. [Connect mail client to mail server](https://github.com/scottgoetz/ansible/wiki/Connect-mail-client-to-mail-server)
